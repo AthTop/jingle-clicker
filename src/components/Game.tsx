@@ -1,8 +1,13 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import bell from "@/assets/bell.png";
+import { loadFromStorage, saveToStorage } from "@/utils/storage.ts";
 
 const Game = () => {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(() => loadFromStorage("count", 0));
+
+  useEffect(() => {
+    saveToStorage("count", count);
+  }, [count]);
 
   const handleClick = () => {
     setCount((c) => c + 1);
