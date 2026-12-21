@@ -4,7 +4,7 @@ A simple festive React app. The goal is to just click the bell!
 
 
 ## Tech stack
-- React
+- React (basic hooks used, useState and useEffect)
 - TailwindCSS
 
 ### Feature  Plans
